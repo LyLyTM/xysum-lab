@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xysum-lab"
+version = "0.1.0"
+description = "Toy simulation of support-sensitive X+Y sorting (arXiv:2612.28799): balanced row merging, forest of equalities and finite-field kernel fingerprints vs heap merge, with exact comparison/representative counting"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+include = ["xysum_lab*"]
